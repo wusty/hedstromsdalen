@@ -3,6 +3,7 @@ import { Link, useLoaderData } from "@remix-run/react";
 
 // ------- Lägg till alla nya poster här:
 import * as post1 from "./oxbron.md";
+import * as post2 from "./samtal.md";
 // import * as post2 from "./why-capitalism-works.md";
 // import * as post3 from "./capitalism-is-gret.md";
 // import * as post4 from "./en-till-utstallning.md";
@@ -12,7 +13,7 @@ import parseFrontMatter from "front-matter";
 // -------- Och här:
 const allPosts = [
   getPostData(post1),
-  // getPostData(post2),
+  getPostData(post2),
   // getPostData(post3),
   // getPostData(post4),
 ];
@@ -61,13 +62,11 @@ export default function Index() {
   return (
     <div className="container mx-auto">
       {/* <h1>Program</h1> */}
-      <ul className="grid grid-cols-3 gap-4">
+      <ul className="flex grid-cols-3 flex-col gap-4">
         {sortedPosts.map((post) => (
           <Link key={post.slug} to={post.slug}>
             <li className="hover:underline">{post.title}</li>
             {post?.default?.props?.children.map((c) => {
-              marked("asd");
-              // debugger;
               if (c === "string") {
                 return null;
               }
