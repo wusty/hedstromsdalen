@@ -10,8 +10,9 @@ import * as post4 from "./den-lille-traeudstilling.mdx";
 import * as post5 from "./odling-1.mdx";
 import * as post6 from "./pauliina-pollanen.mdx";
 import * as post7 from "./talet-sangen-texten.mdx";
-import * as post8 from './tillitskiosk.mdx';
-import * as post9 from './karma-karmansbo.mdx';
+import * as post8 from "./tillitskiosk.mdx";
+import * as post9 from "./karma-karmansbo.mdx";
+import * as post10 from "./moon-half-glass-full-to-the-brim.mdx";
 
 import { marked } from "marked";
 import parseFrontMatter from "front-matter";
@@ -27,6 +28,7 @@ const allPosts = [
   getPostData(post7),
   getPostData(post8),
   getPostData(post9),
+  getPostData(post10),
 ];
 
 export type Program = {
