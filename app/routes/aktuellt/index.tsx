@@ -6,7 +6,7 @@ import { Link, useLoaderData } from "@remix-run/react";
 // import * as post1 from "./karma-karmansbo.mdx";
 // import * as post3 from './tillitskiosk.mdx';
 import * as post1 from "./samla-skog.mdx";
-import * as post2 from "./studio-kolingen-elisabeth-billander.mdx";
+import * as post2 from "./karstorpsvik-puszcza-bialowieska.mdx";
 
 import { marked } from "marked";
 import parseFrontMatter from "front-matter";
