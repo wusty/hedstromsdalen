@@ -7,6 +7,7 @@ import { Link, useLoaderData } from "@remix-run/react";
 // import * as post3 from './tillitskiosk.mdx';
 import * as post1 from "./samla-skog.mdx";
 import * as post2 from "./karstorpsvik-puszcza-bialowieska.mdx";
+import pic from 'public/img/startpage.jpg'
 
 import { marked } from "marked";
 import parseFrontMatter from "front-matter";
@@ -82,6 +83,9 @@ export default function Index() {
           </Link>
         ))}
       </ul>
+      <div className="pt-16">
+        <img alt="" src={pic} className="h-80"/>
+      </div>
     </div>
   );
 }
