@@ -16,6 +16,7 @@ import * as post10 from "./moon-half-glass-full-to-the-brim.mdx";
 import * as post11 from "./odlingskooperativ.mdx";
 import * as post12 from './studio-kolingen-elisabeth-billander.mdx';
 import * as post13 from './sommaraktivitet-for-barn.mdx';
+import * as post14 from "./karstorpsvik-puszcza-bialowieska.mdx";
 
 import { marked } from "marked";
 import parseFrontMatter from "front-matter";
@@ -35,6 +36,7 @@ const allPosts = [
   getPostData(post11),
   getPostData(post12),
   getPostData(post13),
+  getPostData(post14),
 ];
 
 export type Program = {
